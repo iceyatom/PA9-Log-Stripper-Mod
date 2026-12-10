@@ -51,7 +51,7 @@ public final class StrippableRegistry {
 		registries.lookupOrThrow(Registries.BLOCK_TRANSFORMER).get(BlockTransformers.AXE).ifPresent(axe -> {
 			for (BlockTransformer.BlockTransformData data : axe.value().transforms()) {
 				// The axe transformer also scrapes and de-waxes copper; keep only stripping.
-				if (!data.sound().is(SoundEvents.AXE_STRIP.key())
+				if (!data.sound().map(sound -> sound.is(SoundEvents.AXE_STRIP.unwrapKey().orElseThrow())).orElse(false)
 						|| !(data.blockStateProvider().value() instanceof RuleBasedStateProvider rules)) {
 					continue;
 				}

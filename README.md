@@ -17,15 +17,15 @@ mod would need to be installed server-side as well — not a supported v1.0 scen
 
 | | |
 |---|---|
-| Minecraft | Java Edition 26.2 |
-| Fabric Loader | 0.19.3 |
-| Fabric API | 0.154.2+26.2 |
+| Minecraft | Java Edition 26.4 |
+| Fabric Loader | 0.20.0+ |
+| Fabric API | 0.169.3+26.4 |
 | Fabric Loom | 1.17-SNAPSHOT |
 | JDK | 25 (Temurin 25.0.3 tested) |
 | Gradle wrapper | 9.5.1 |
 
-Official Mojang mappings (no Yarn for 26.x). Class names were verified against the 26.2
-jars at build time; patch releases of 26.2 may shift names.
+Official Mojang mappings (no Yarn for 26.x). Class names were verified against the 26.4
+jars at build time; patch releases of 26.4 may shift names.
 
 ## Build
 
@@ -35,17 +35,17 @@ java -version        # must report 25
 gradlew.bat build    # Windows       (./gradlew build on macOS/Linux)
 ```
 
-Output: `build/libs/logstripper - 26.2 - 1.0.0.jar`
+Output: `build/libs/logstripper - 26.4 - 1.0.0.jar`
 
 (The Gradle wrapper is already generated in this repo. If regenerating it from scratch,
 note that Loom 1.17 requires Gradle 9.5+.)
 
 ## Install
 
-1. Install Fabric Loader 0.19.3+ for Minecraft 26.2 via the Fabric installer.
-2. Put `fabric-api-0.154.2+26.2.jar` in `.minecraft/mods/`.
-3. Put `logstripper - 26.2 - 1.0.0.jar` in `.minecraft/mods/`.
-4. Launch the `fabric-loader-26.2` profile.
+1. Install Fabric Loader 0.20.0+ for Minecraft 26.4 via the Fabric installer.
+2. Put `fabric-api-0.169.3+26.4.jar` in `.minecraft/mods/`.
+3. Put `logstripper - 26.4 - 1.0.0.jar` in `.minecraft/mods/`.
+4. Launch the `fabric-loader-26.4` profile.
 
 ## Behavior details
 

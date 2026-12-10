@@ -104,8 +104,7 @@ public abstract class AbstractContainerScreenMixin extends Screen {
 	}
 
 	@Inject(method = "extractRenderState", at = @At("TAIL"))
-	private void logstripper$drawSlotFlashes(GuiGraphicsExtractor extractor, int mouseX, int mouseY,
-			float partialTick, CallbackInfo ci) {
+	private void logstripper$drawSlotFlashes(GuiGraphicsExtractor extractor, CallbackInfo ci) {
 		if (!LogStripperConfig.get().highlightChangedSlots || !StripFlashTracker.hasFlashes()) {
 			return;
 		}

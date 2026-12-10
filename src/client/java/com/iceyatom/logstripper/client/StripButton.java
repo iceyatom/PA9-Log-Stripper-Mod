@@ -51,7 +51,7 @@ public class StripButton extends AbstractButton {
 	}
 
 	@Override
-	protected void extractContents(GuiGraphicsExtractor extractor, int mouseX, int mouseY, float partialTick) {
+	protected void extractContents(GuiGraphicsExtractor extractor) {
 		int x = getX();
 		int y = getY();
 		// Subtle highlight behind the icon on hover, only when the button can actually act.
